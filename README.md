@@ -1,16 +1,19 @@
-## Hi there 👋
+# Howdy 🤠
 
-<!--
-**lkennedy67/lkennedy67** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm **lkennedy67**, a game developer.
 
-Here are some ideas to get you started:
+## About
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌟 Open source enthusiast
+- 🧠 Lifelong learner
+- 🐛 Bug hunter by night
+- 🎯 Goal: ship something useful every week
+- 💬 Ask me anything about code
+
+## Tech
+
+`tmux` `Vue` `Vim` `Deno` `Astro`
+
+---
+
+_Long walks while debugging._
